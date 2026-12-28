@@ -1,0 +1,15 @@
+Chembra 100 / ചെമ്പ്ര 100
+Copyright (c) 2026 @chembra_100 (https://www.instagram.com/chembra_100/). All rights reserved.
+
+You may play the game at https://chembra100.com.
+Without prior written permission from the copyright holder, you may not copy, modify, host,
+republish, sell or distribute the game's code, story, missions, voices, page design,
+name or pictures, in whole or in part.
+
+The parts below belong to others and keep their own licences. Nothing above limits those licences.
+- three.js: MIT licence (THREE-LICENSE.txt)
+- PeerJS: MIT licence, (c) Michelle Bu and Eric Zhang (https://github.com/peers/peerjs)
+- Weapons, sky, rocks, roots, plants, props and textures: Poly Haven, CC0
+- Bodies: MakeHuman, CC0
+- Horse: "Bay Horse" by vinish.dev, CC BY 4.0, modified (https://creativecommons.org/licenses/by/4.0/)
+- Mountain relief: Terrain Tiles, Mapzen, SRTM / NASA
