@@ -20,14 +20,14 @@ var d=L('pqx');if(d!==null&&+d===l&&l>0){down();l--;if(!au)i=l}
 L('pqx',l);var c=function(){L('pqx',null)};addEventListener('pagehide',c);document.addEventListener('visibilitychange',function(){document.hidden?c():L('pqx',l)});
 return{l:l,auto:au,s:au?'auto':N[l],down:down,up:function(){var t=l+1;if(t<=2&&!(+L('pqc')&&t>=+L('pqc')))L('pqa',t)}}})();
 window.LD=(function(){var st=0,q=null,tp=0;try{st=+sessionStorage.getItem('st')}catch(e){}if(st===4||!st&&/tholpetty/.test(location.hash)){tp=1;st=2}try{q=localStorage.getItem('pq')}catch(e){}st=(st>=2||!st&&/mananthavady|forest|edakkal/.test(location.hash))?2:1;if(!q)q=matchMedia('(pointer:coarse)').matches?'low':'high';
-var J={"lod.js":187820,"world.js":53669,"game.js":104117,"human.js":1391185,"arms.js":234924,"ele.js":312285,"horse.js":527342,"horsehi.js":781708,"guns.js":561579,"forest-data.js":1302186,"three.module.min.js":174000},T={"tex1":6.3,"tex2":11.5,"tl1":3.5,"tl2":6.3},all=T[(GQ.l>0?'tex':'tl')+st]*1e6,got=0,seen={},t0=Date.now(),v=0,run=1;
+var J={"lod.js":187820,"world.js":53669,"game.js":105380,"human.js":1391185,"arms.js":234924,"ele.js":312285,"horse.js":527342,"horsehi.js":781708,"guns.js":561579,"forest-data.js":1302186,"three.module.min.js":174000},T={"tex1":6.3,"tex2":11.5,"tl1":3.5,"tl2":6.3},all=T[(GQ.l>0?'tex':'tl')+st]*1e6,got=0,seen={},t0=Date.now(),v=0,run=1;
 document.write('<script defer src="human.js?v=31d6eb90"><\/script><script defer src="guns.js?v=6daf5b0a"><\/script><script defer src="arms.js?v=aec1b3b9"><\/script><script defer src="lod.js?v=ac2edb12"><\/script>'+(st===2?'<script defer src="forest-data.js?v=c74d14f1"><\/script>':'')+(tp?'<script defer src="horse.js?v=e56a5576"><\/script>'+'<script defer src="ele.js?v=750e038c"><\/script>'+(GQ.l>1?'<script defer src="horsehi.js?v=8908b594"><\/script>':''):''));
 function add(l){l.forEach(function(e){var f=e.name.split('?')[0].split('/').pop();if(seen[f]||/mp3$/.test(f))return;seen[f]=1;got+=J[f]||(/webp$/.test(f)?(e.encodedBodySize||90000):0)})}
 try{new PerformanceObserver(function(l){add(l.getEntries())}).observe({type:'resource',buffered:true})}catch(e){}
 function tick(){if(!run)return;var b=document.querySelector('#bar i'),k=Math.min(.96,got/all);v+=(Math.max(k,Math.min(k+.10,1-Math.exp(-(Date.now()-t0)/30000)))-v)*.12;if(b){b.style.width=v*100+'%';var s=document.getElementById('barT');if(s)s.textContent=Math.round(v*100)+'%'}requestAnimationFrame(tick)}requestAnimationFrame(tick);
 return{end:function(){run=0},st:st}})();
 </script>
-<link rel="modulepreload" href="world.js?v=668c0904"><link rel="modulepreload" href="game.js?v=b7424fc3">
+<link rel="modulepreload" href="world.js?v=668c0904"><link rel="modulepreload" href="game.js?v=af31a0e8">
 <style>
 :root{color-scheme:dark;--ink:#efe8da;--dim:#b9b0a0;--warm:#e6c48f}
 [hidden]{display:none!important}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -196,7 +196,7 @@ body{container-type:size}
 <div class="scr" id="pause"><h2></h2><button class="go" id="resume"></button><button class="go" id="ctlP"></button><button class="go" id="qual2"><b></b><small></small></button><button class="go" id="quit"></button><button class="go" id="again"></button><button class="go" id="mus2"></button><button class="go" id="nat2"></button><button class="go" id="full2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span></span></button></div>
 <div id="safe" aria-hidden="true"></div><div class="scr" id="ins"><div><h2 id="insT"></h2><p id="insW"></p><ol id="insL"></ol><div><button class="go" id="insX"></button><button class="go" id="insC"></button></div></div></div><div id="toast" role="status"></div><div id="slw" role="status"></div><div class="scr" id="ctl"><header><h2></h2><button id="ctlX"></button></header><div id="ctlB"></div></div>
 <div id="edp"><p><b id="edN"></b><span id="edTt" style="display:inline"></span></p><div><span><em id="edSl" style="font-style:normal"></em><button id="edS-">−</button><b id="edS" style="font-weight:400"></b><button id="edS+">+</button></span><span><em id="edOl" style="font-style:normal"></em><button id="edO-">−</button><b id="edO" style="font-weight:400"></b><button id="edO+">+</button></span><button id="edH"></button><button id="edR"></button><button id="edD"></button></div></div>
-<script type="module" src="world.js?v=668c0904"></script><script type="module" src="game.js?v=b7424fc3"></script>
+<script type="module" src="world.js?v=668c0904"></script><script type="module" src="game.js?v=af31a0e8"></script>
 </html>
 
 <script>if('serviceWorker' in navigator&&location.protocol==='https:'||location.hostname==='localhost')addEventListener('load',function(){navigator.serviceWorker.register('sw.js').then(function(){return navigator.serviceWorker.ready}).then(function(r){var b=location.href.split('#')[0].split('?')[0];setTimeout(function(){var l=performance.getEntriesByType('resource').map(function(e){return e.name.split('?')[0]}).filter(function(u){return u.indexOf(b)===0}).map(function(u){return u.slice(b.length)});r.active&&r.active.postMessage(l)},9000)}).catch(function(){})})</script>
